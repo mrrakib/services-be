@@ -1,0 +1,29 @@
+.app-header {
+  background: #ffffff;
+  padding: 14px 0;
+  border-bottom: 1px solid #eef1f5;
+}
+
+.logo-img {
+  height: 36px;
+  width: auto;
+  margin-right: 10px;
+}
+
+.logo-text {
+  font-weight: 600;
+  font-size: 18px;
+  color: #2c3e50;
+}
+
+.nav-links .nav-item {
+  margin-left: 22px;
+  text-decoration: none;
+  color: #5f6b7a;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.nav-links .nav-item:hover {
+  color: #2563eb;
+}

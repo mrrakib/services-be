@@ -1,0 +1,10 @@
+<div class="text-center mb-5">
+  <h2 class="fw-bold">Explore Our Services</h2>
+  <p class="text-muted">Free tools for everyday productivity</p>
+</div>
+
+<div class="row g-4">
+  <div class="col-md-4" *ngFor="let s of services">
+    <app-service-card [service]="s"></app-service-card>
+  </div>
+</div>
