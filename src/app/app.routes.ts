@@ -11,6 +11,11 @@ export const routes: Routes = [
         loadComponent: () =>
           import('./pages/home/home.component').then((m) => m.HomeComponent),
       },
+      {
+        path: 'qr',
+        loadComponent: () =>
+          import('./features/qr/qr/qr.component').then((m) => m.QrComponent),
+      },
     ],
   },
 ];

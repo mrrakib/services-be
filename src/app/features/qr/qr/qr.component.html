@@ -1,0 +1,29 @@
+<div class="container py-5">
+  <div class="card p-4 shadow-sm border-0 col-md-6 mx-auto">
+    <h4 class="fw-bold mb-3 text-center">QR Code Generator</h4>
+
+    <input
+      class="form-control mb-3"
+      placeholder="Enter text"
+      [(ngModel)]="text"
+    />
+
+    <button
+      class="btn btn-primary w-100 mb-3"
+      (click)="generate()"
+      [disabled]="loading"
+    >
+      Generate QR
+    </button>
+
+    <div class="text-center" *ngIf="qrImage">
+      <img [src]="qrImage" class="img-fluid mb-3" style="max-width: 200px" />
+
+      <div>
+        <button class="btn btn-outline-secondary" (click)="download()">
+          Download
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
